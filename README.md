@@ -1,73 +1,106 @@
-# Welcome to your Lovable project
+## 📌 Campus Echo
 
-## Project info
+Campus Echo is a web-based platform designed to enhance communication and engagement within a college campus. It provides a centralized space for students and faculty to share announcements, updates, and campus-related information efficiently.
 
-**URL**: https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID
+---
 
-## How can I edit this code?
+## 🚀 Features
 
-There are several ways of editing your application.
+* 📢 Campus announcements and updates
+* 👥 Student and faculty interaction
+* 📝 Post creation and management
+* 🔍 Easy navigation and user-friendly interface
+* 🌐 Responsive design for multiple devices
 
-**Use Lovable**
+---
 
-Simply visit the [Lovable Project](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and start prompting.
+## 🛠️ Tech Stack
 
-Changes made via Lovable will be committed automatically to this repo.
+**Frontend**
 
-**Use your preferred IDE**
+* HTML
+* CSS
+* JavaScript
+* React (if applicable)
 
-If you want to work locally using your own IDE, you can clone this repo and push changes. Pushed changes will also be reflected in Lovable.
+**Backend**
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+* Node.js
+* Express.js
 
-Follow these steps:
+**Database**
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+ MongoDB / Firebase / SQL 
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+---
 
-# Step 3: Install the necessary dependencies.
-npm i
+## 📂 Project Structure
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
-npm run dev
+```
+campus-echo/
+│── frontend/
+│── backend/
+│── public/
+│── src/
+│── package.json
+│── README.md
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## ⚙️ Installation & Setup
 
-**Use GitHub Codespaces**
+1. Clone the repository:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+   ```bash
+   git clone https://github.com/logitha-b/campus--echo.git
+   ```
 
-## What technologies are used for this project?
+2. Navigate to the project folder:
 
-This project is built with:
+   ```bash
+   cd campus--echo
+   ```
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+3. Install dependencies:
 
-## How can I deploy this project?
+   ```bash
+   npm install
+   ```
 
-Simply open [Lovable](https://lovable.dev/projects/REPLACE_WITH_PROJECT_ID) and click on Share -> Publish.
+4. Run the project:
 
-## Can I connect a custom domain to my Lovable project?
+   ```bash
+   npm start
+   ```
 
-Yes, you can!
+---
 
-To connect a domain, navigate to Project > Settings > Domains and click Connect Domain.
+## 🎯 Purpose of the Project
 
-Read more here: [Setting up a custom domain](https://docs.lovable.dev/features/custom-domain#custom-domain)
+Campus Echo was developed as an academic project to demonstrate full-stack web development skills, focusing on real-world campus communication challenges and practical software design.
+
+---
+
+## 🔮 Future Enhancements
+
+* User authentication and roles
+* Notification system
+* Event management module
+* Mobile application support
+
+---
+
+## 👩‍💻 Author
+
+**Logitha B**
+**Madhumitha E**
+**Monika T**
+
+---
+
+## 📜 License
+
+This project is for educational purposes.
+
+
